@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+logs/
+log/
+
+
+.env
+
+old_backend/logs/app.log 
